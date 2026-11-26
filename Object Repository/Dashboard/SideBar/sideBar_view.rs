@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>sideBar_view</name>
+   <tag></tag>
+   <elementGuidId>7eaedf59-a6ad-485f-8e24-4f4aa892d536</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//span[normalize-space()='${keyword}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//span[normalize-space()='${keyword}']</value>
+      <webElementGuid>f52a869f-f31c-4946-8a45-5065f10c0d32</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

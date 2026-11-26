@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>breadcrumbs_txt</name>
+   <tag></tag>
+   <elementGuidId>f72aad67-6b0f-4890-b138-d3429c3f4862</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//h6[normalize-space()='${keyword}']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h6[normalize-space()='${keyword}']</value>
+      <webElementGuid>2b9bfbab-b595-4e51-bfa0-9c434220c44b</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

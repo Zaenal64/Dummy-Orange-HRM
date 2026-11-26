@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdownStatus</name>
+   <tag></tag>
+   <elementGuidId>a0519b64-b47e-4d8b-95d9-e0e23220e37f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>(//div[@class='oxd-select-text-input'])[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>(//div[@class='oxd-select-text-input'])[2]</value>
+      <webElementGuid>095369db-1bfd-496e-a6fa-089f48b89bcd</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

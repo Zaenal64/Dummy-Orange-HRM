@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>titleLogin_txt</name>
+   <tag></tag>
+   <elementGuidId>ac9ed31e-2f7d-4df8-9dfe-e43206f2a090</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//h5[normalize-space()='Login']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h5[normalize-space()='Login']</value>
+      <webElementGuid>e622d625-91db-4bd0-97f2-7762baaf1126</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

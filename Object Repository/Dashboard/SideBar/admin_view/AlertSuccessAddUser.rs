@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>AlertSuccessAddUser</name>
+   <tag></tag>
+   <elementGuidId>c4b200a7-7d1b-4509-810e-e8332f3b2b33</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//div[contains(@class,'oxd-toast--success')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[contains(@class,'oxd-toast--success')]</value>
+      <webElementGuid>a07a5500-3e48-40ff-93f5-eca6c9355f61</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

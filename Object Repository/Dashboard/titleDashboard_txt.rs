@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>titleDashboard_txt</name>
+   <tag></tag>
+   <elementGuidId>16a28519-5c98-47d8-8902-9f8535ca69b2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//h6[normalize-space()='Dashboard']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h6[normalize-space()='Dashboard']</value>
+      <webElementGuid>445e8acb-ed29-43e1-a3ee-86a09485e1ac</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

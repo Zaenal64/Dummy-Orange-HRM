@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>listUserRole</name>
+   <tag></tag>
+   <elementGuidId>875d692e-fe95-40e2-9ef9-bf315b1ee29f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//div[@role='option']//span[text()='${roleName}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@role='option']//span[text()='${roleName}']</value>
+      <webElementGuid>a3716929-46e4-4595-b5e4-24cab45a808a</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

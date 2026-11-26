@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>listStatus</name>
+   <tag></tag>
+   <elementGuidId>0421aea3-2d14-4966-aaf0-651097dc00e8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//div[@role='option']//span[text()='${status}']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@role='option']//span[text()='${status}']</value>
+      <webElementGuid>5f013ad7-09a4-426e-b7f9-a6196c74c8bb</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

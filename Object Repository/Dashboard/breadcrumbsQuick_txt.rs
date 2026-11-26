@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>breadcrumbsQuick_txt</name>
+   <tag></tag>
+   <elementGuidId>36bd86b7-acf3-4b8b-9eeb-55b1ef7f52e5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//div[contains(@class,'oxd-topbar-header-title')]//h6</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[contains(@class,'oxd-topbar-header-title')]//h6</value>
+      <webElementGuid>6d4545e8-89d3-4c03-b4ec-8383bfe4f490</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

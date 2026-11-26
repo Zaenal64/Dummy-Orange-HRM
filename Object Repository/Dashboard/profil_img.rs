@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>profil_img</name>
+   <tag></tag>
+   <elementGuidId>6ac02b07-40e8-424f-86d3-a4f1d5d50a70</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//img[@class='oxd-userdropdown-img']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//img[@class='oxd-userdropdown-img']</value>
+      <webElementGuid>66cd9fb9-3172-4c3d-a572-8b323bd5d9c7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

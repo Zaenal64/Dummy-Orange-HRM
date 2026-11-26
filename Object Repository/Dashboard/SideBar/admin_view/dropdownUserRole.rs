@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdownUserRole</name>
+   <tag></tag>
+   <elementGuidId>39c3b8a7-b436-46d4-8ec8-422cc5fb23b5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>(//div[@class='oxd-select-text-input'])[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>(//div[@class='oxd-select-text-input'])[1]</value>
+      <webElementGuid>3dcff5c4-5e25-477b-aeb1-1cd7a484cbb9</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
